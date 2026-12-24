@@ -1,0 +1,6 @@
+{
+  "name": "Neşeli TV",
+  "description": "Çocuklar için renkli, büyük butonlu, HLS/M3U8 ve YouTube destekli, ebeveyn kilitli canlı televizyon uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
